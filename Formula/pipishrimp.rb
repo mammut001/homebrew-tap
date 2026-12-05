@@ -1,5 +1,3 @@
-# Template: at-sign delimited upper-case placeholders are filled in by
-# packaging/scripts/render-formula.sh. Do not publish this file as-is.
 class Pipishrimp < Formula
   desc "Terminal coding agent powered by the pipi-shrimp-agent core"
   homepage "https://github.com/mammut001/pipi-shrimp-agent"
@@ -18,6 +16,8 @@ class Pipishrimp < Formula
   end
 
   on_linux do
+    depends_on "dbus"
+
     on_arm do
       url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.0/pipishrimp-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
       sha256 "0b18ca8f45cc352678194c3daffb795a80dbc5f55759117fcfbe6ea041141d41"
@@ -26,10 +26,6 @@ class Pipishrimp < Formula
       url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.0/pipishrimp-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "c11f8092adcca58c676016469e734865d284914d1c57e79ff37cd976484391e2"
     end
-  end
-
-  on_linux do
-    depends_on "dbus"
   end
 
   def install
