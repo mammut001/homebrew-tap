@@ -7,6 +7,6 @@ brew tap mammut001/tap
 brew install pipishrimp
 ```
 
-The `pipishrimp` formula is added here by each CLI release (tag `cli-vX.Y.Z` in the main repository renders
-`pipishrimp.rb` with the real download URLs and checksums). Until the first release is published,
-`Formula/` is empty and `brew install pipishrimp` will report that no formula was found.
+The `pipishrimp` formula is updated here for each CLI release (tag `cli-vX.Y.Z` in the main repository renders
+`pipishrimp.rb` with the real download URLs and checksums, attached to the release). Current version: 0.1.0
+(macOS arm64 / x86_64, Linux arm64 / x86_64).
