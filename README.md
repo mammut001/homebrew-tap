@@ -4,6 +4,7 @@ Homebrew tap for [pipishrimp](https://github.com/mammut001/pipi-shrimp-agent), t
 
 ```bash
 brew tap mammut001/tap
+brew trust mammut001/tap   # recent Homebrew refuses formulae from taps you have not trusted
 brew install pipishrimp
 ```
 
