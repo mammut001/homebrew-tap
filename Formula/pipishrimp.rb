@@ -1,17 +1,17 @@
 class Pipishrimp < Formula
   desc "Terminal coding agent powered by the pipi-shrimp-agent core"
   homepage "https://github.com/mammut001/pipi-shrimp-agent"
-  version "0.1.0"
+  version "0.1.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.0/pipishrimp-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "da67879f4c6786a7bd08bb29e98d922d0f2104ab5ea510289839cb99c11bf5b2"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.2/pipishrimp-0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "4fec67c363c449fffb93fefebd07bbcd092896b1738634c146a176bee1f6b2f6"
     end
     on_intel do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.0/pipishrimp-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3f4b5c66d0ad904206b95075af652eda03fdcb8f7a83b64b7d3134980b3269fc"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.2/pipishrimp-0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "0dde28ad1fd63919e61d7861d7ac0e9ce17e520bf2702e567d721b0c9108d29a"
     end
   end
 
@@ -19,12 +19,12 @@ class Pipishrimp < Formula
     depends_on "dbus"
 
     on_arm do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.0/pipishrimp-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0b18ca8f45cc352678194c3daffb795a80dbc5f55759117fcfbe6ea041141d41"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.2/pipishrimp-0.1.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9ae56d94b9efe56a7260583fdd12aa820c0627b75c2ba0ae8d487a9c294f648d"
     end
     on_intel do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.0/pipishrimp-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c11f8092adcca58c676016469e734865d284914d1c57e79ff37cd976484391e2"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.2/pipishrimp-0.1.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b9315ebd0ed2f42602317024a3ee6150554d3f4441bef068d16b254416d866af"
     end
   end
 
