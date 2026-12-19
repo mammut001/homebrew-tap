@@ -1,17 +1,17 @@
 class Pipishrimp < Formula
   desc "Terminal coding agent powered by the pipi-shrimp-agent core"
   homepage "https://github.com/mammut001/pipi-shrimp-agent"
-  version "0.1.9"
+  version "0.1.10"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.9/pipishrimp-0.1.9-aarch64-apple-darwin.tar.gz"
-      sha256 "ef1334f210f2f8138e524a63c630533a0947b3dd2f25b3732188f6a4a96ebe39"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.10/pipishrimp-0.1.10-aarch64-apple-darwin.tar.gz"
+      sha256 "2f6ef86122c719fabd992d1b6104e152bdacf6d29c72f4e00dd370932577a8a1"
     end
     on_intel do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.9/pipishrimp-0.1.9-x86_64-apple-darwin.tar.gz"
-      sha256 "b9c5cd01405e09f18d4ecbf01f1737c08b0f7a462daff2e1f064668f9a4e27c6"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.10/pipishrimp-0.1.10-x86_64-apple-darwin.tar.gz"
+      sha256 "8fd2bce95fbfee2666b1b0bb67eb5f8702a540e1628367454d58f07a59412415"
     end
   end
 
@@ -19,12 +19,12 @@ class Pipishrimp < Formula
     depends_on "dbus"
 
     on_arm do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.9/pipishrimp-0.1.9-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5d42f86b54018f1274253eafc6cc126944719600a71e9c94601801f68067ba1f"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.10/pipishrimp-0.1.10-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cb202a5e4200f1823576755ac3be353f160af288805528bf820ec03bbb5dbebe"
     end
     on_intel do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.9/pipishrimp-0.1.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b4f2eeac3fa44260952ac32f3ca91abeb7f45c6a948b40a6d8fe1a4541bd9bbf"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.10/pipishrimp-0.1.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "70c5802751b57f61e26a56d5f650612689692c7e738e289be49fbee70e3ada93"
     end
   end
 
