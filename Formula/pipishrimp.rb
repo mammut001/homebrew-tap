@@ -1,17 +1,17 @@
 class Pipishrimp < Formula
   desc "Terminal coding agent powered by the pipi-shrimp-agent core"
   homepage "https://github.com/mammut001/pipi-shrimp-agent"
-  version "0.1.10"
+  version "0.1.11"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.10/pipishrimp-0.1.10-aarch64-apple-darwin.tar.gz"
-      sha256 "2f6ef86122c719fabd992d1b6104e152bdacf6d29c72f4e00dd370932577a8a1"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.11/pipishrimp-0.1.11-aarch64-apple-darwin.tar.gz"
+      sha256 "bed6a543c90b4abe83ecf68af5d5a49848233307657bb38faf0c7e2eb4cfa284"
     end
     on_intel do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.10/pipishrimp-0.1.10-x86_64-apple-darwin.tar.gz"
-      sha256 "8fd2bce95fbfee2666b1b0bb67eb5f8702a540e1628367454d58f07a59412415"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.11/pipishrimp-0.1.11-x86_64-apple-darwin.tar.gz"
+      sha256 "b965bd897cbd2eaa4ee46e6af12392299a2abdeffe5e623c5d86c9f94e463839"
     end
   end
 
@@ -19,12 +19,12 @@ class Pipishrimp < Formula
     depends_on "dbus"
 
     on_arm do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.10/pipishrimp-0.1.10-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cb202a5e4200f1823576755ac3be353f160af288805528bf820ec03bbb5dbebe"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.11/pipishrimp-0.1.11-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c541b1fdf1fc49bbb68b170965721e6e3e3141ab7fceb3e1828de64f39b52f1c"
     end
     on_intel do
-      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.10/pipishrimp-0.1.10-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "70c5802751b57f61e26a56d5f650612689692c7e738e289be49fbee70e3ada93"
+      url "https://github.com/mammut001/pipi-shrimp-agent/releases/download/cli-v0.1.11/pipishrimp-0.1.11-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fddd48c8971d6ca6be7edc27f53840aab3a68bc29594efdc22a52086abb27417"
     end
   end
 
